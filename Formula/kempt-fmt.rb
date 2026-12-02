@@ -1,25 +1,25 @@
 class KemptFmt < Formula
   desc "A pre-commit-friendly multi-language formatter (ktfmt, google-java-format, license headers, whitespace)"
   homepage "https://github.com/ZacSweers/kempt"
-  version "0.4.0"
+  version "0.7.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/ZacSweers/kempt/releases/download/v0.4.0/kempt-fmt-aarch64-apple-darwin.tar.xz"
-      sha256 "cfc32615e910483849a63c1304271cb8da83716604c8a94b408a20e0203e071e"
+      url "https://github.com/ZacSweers/kempt/releases/download/v0.7.0/kempt-fmt-aarch64-apple-darwin.tar.xz"
+      sha256 "612282a4d5de9d70781bce6717fa600b2ed58136c97a0a353e1538814cad585e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ZacSweers/kempt/releases/download/v0.4.0/kempt-fmt-x86_64-apple-darwin.tar.xz"
-      sha256 "6c36c1b988752f09be11f67bbb6b8b7e0d356dd495c6a1b7780365ce5e8be25b"
+      url "https://github.com/ZacSweers/kempt/releases/download/v0.7.0/kempt-fmt-x86_64-apple-darwin.tar.xz"
+      sha256 "e764362695ebd9781ff730a6bdecf1fee3c012a505f4a337baa8fce705996055"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/ZacSweers/kempt/releases/download/v0.4.0/kempt-fmt-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "a5fa9a4229bcaf1fc8179a028aa4850679e80ee7707b2e5ccad8f9f8a19c6bbb"
+      url "https://github.com/ZacSweers/kempt/releases/download/v0.7.0/kempt-fmt-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "1e56e9b68698ef27ba1e23959a21de4b39f3b1ff69a5912981372ce68602eabf"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ZacSweers/kempt/releases/download/v0.4.0/kempt-fmt-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "3e19af4cb9239c781c143ff88bf8dc9941fd245e9ff8b6c5c9dd1b1dd14bd783"
+      url "https://github.com/ZacSweers/kempt/releases/download/v0.7.0/kempt-fmt-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "2d1848b5795c97734b46b4217eb299e0d33d71214bd87846e181edeaeb3a3a6a"
     end
   end
   license "Apache-2.0"
